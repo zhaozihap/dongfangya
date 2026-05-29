@@ -1,0 +1,259 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0b1020;
+            color: #f5f5f5;
+            font-family: "微软雅黑", sans-serif;
+        }
+    /* 导航栏 */
+        /* 导航信息栏 */
+        #intro,#skill-wrap,#equip,#shuliandu,#skin-box,#haibao,#quote{
+            scroll-margin-top:200px;
+        }
+        
+        
+        /* 顶部Banner（点击切换视频） */
+        .logo{
+            width: 59px;
+            height: 58px;
+
+        }
+        .logo img{
+            width: 100%;
+            height: 100%;
+
+        }
+
+    /* 悬浮隐藏 */
+        .container1 {
+            position: relative;
+            width: 1600px;   /* 自行修改尺寸 */
+            height: 800px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .container1 img,
+        .container1 video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* 默认显示图片，视频正常加载但不控制显隐，只靠层级 */
+        .container1 img {
+            z-index: 2; /* 图片在上层，遮挡视频 */
+            transition: opacity 0.2s; /* 淡入淡出过渡 */
+        }
+        .container1 video {
+            z-index: 1; /* 视频在下层 */
+        }
+        /* 鼠标悬浮：图片透明隐藏 */
+        .container1:hover img {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+    /* 内容容器 */
+        .container {
+            width: 1100px;
+            margin: 40px auto;
+        }
+        h2 {
+            color: #73c0ff;
+            margin: 30px 0 15px;
+            border-left: 5px solid #4fc3f7;
+            padding-left: 10px;
+        }
+    /* 简介区 */
+        .intro {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        .intro img {
+            width: 260px;
+            border-radius: 8px;
+        }
+        .intro p {
+            line-height: 1.8;
+            font-size: 15px;
+            color: #ddd;
+        }
+    /* 技能卡片 */
+        .skill-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .skill-card {
+            width: 250px;
+            background: #1a2442;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #ff9b04;
+        }
+        .skill-card h3 {
+            color: #73c0ff;
+            margin-bottom: 8px;
+        }
+        nav {
+            background: #151c35;
+            height: 65px;
+            line-height: 65px;
+            text-align: center;
+        }
+        nav a {
+            color: #73c0ff;
+            text-decoration: none;
+            font-size: 17px;
+            margin: 0 20px;
+        }
+        nav a:hover {
+            color: #ffa704;
+            text-shadow: 0 0 8px #4fc3f7;
+        }
+    /* 出装铭文 */
+        .equip {
+            display: flex;
+            gap: 30px;
+        }
+        .equip-box {
+            flex: 1;
+            background: #1a2442;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .equip-box p{
+            float: left;
+        }
+    /* 皮肤头像 */
+        .skin-boxs {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            padding: 10px 0;
+        }
+        .skin-boxs img {
+            width: 180px;
+            border-radius: 8px;
+        }
+        .skin-boxs img:hover{
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgb(243, 94, 1);
+        }
+
+    /*熟练度*/
+        .shuliandu{
+            width: 50px;
+            height: 50px;
+            display: flex;
+            gap: 15px;
+
+        }
+        .shuliandu img{
+            width: 100%;
+            height: 100%;
+        }
+        
+        
+
+        /* 台词 */
+        .quote {
+            background: #1a2442;
+            padding: 20px;
+            border-radius: 10px;
+            font-style: italic;
+            color: #b0d8ff;
+        }
+        
+        /*海报*/
+        h4{
+            color: #0026fcec;
+            font-size: 15px;
+            margin: 5px;
+            text-align: center;
+        }
+        .haibao{
+            width: 1128px;
+            height: 574.1px;
+        }
+        .haibao img{
+            width: 100%;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        .banner1-wrap {
+            border: 4px solid red;
+            border-radius: 8px;
+            overflow: hidden;
+            width: 1128px;
+            height: 574.175px;
+            margin: 0 auto;
+        }
+
+        /* 轮播视口 */
+        .banner1 {
+            width: 1128px;
+            height: 574.175px;
+            overflow: hidden;
+        }
+        /* 滑动容器 */
+        .banner1-box1 {
+            width: 4512px;
+            height: 574.175px;
+            display: flex;
+            transition: 0.5s ease;
+        }
+
+        /* 图片 */
+        .banner1-box1 img {
+            width: 1128px;
+            height: 574.175px;
+            display: block;
+        }
+
+        /* 音频 */
+        .audio-box {
+            text-align: center;
+            margin: 30px 0;
+        }
+        audio {
+            width: 300px;
+        }
+        span p img{
+            width: 40px;
+            margin: 10px;
+            float: left;
+            margin-left: 10px;
+        }
+        p img{
+            width: 40px;
+            margin: 10px;
+            float: left;
+            margin-left: 10px;
+        }
+        .mingwen{
+            width: 30px;
+            height: 30px;
+            gap: 20px;
+            display: flex;
+            float: right;
+           
+        }
+        .mingwen img{
+            width: 100%;
+            height: 100%;
+
+
+        }
+
+        
